@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rayce's Site</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <h1>Rayce's Website</h1>
+            <img src="images/RayceLogo.png" width="200" alt="Site Logo">
+        </header>
+        <main>
+            <section>
+                <img src="./wwr/images/logo.png" width="200" alt="Dry Oar Logo">
+                <div class="text">
+                    <h3>White Water Rafting</h3>
+                    <p>In my Web Fundamentals class, I practiced making a website. Check out my work on the Dry Oar page.</p>
+                </div>
+            </section>
+            <section id="icesection">
+                <div class="text">
+                    <h3>I.C.E.</h3>
+                    <p>I.C.E. stands for "In-Class Exercises. This is a collection of short programming challenges I did in class.</p>
+                </div>
+                <img src="images/iceCube.png" width="200" alt="Ice Cube">
+            </section>
+            <section>
+                <img src="images/question.gif" width="200" alt="Question Mark">
+                <div class="text">
+                    <h3>About Me</h3>
+                    <p>Want to know more about me? Click the "About Me" navigation link, and find out.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- This is the navigation sidebar thing -->
+    <nav id="Sidenav">
+        <a href="index.html">Home</a>
+        <a href="wwr/index.html">WWR</a>
+        <a href="ice/ice.html">ICE</a>
+        <a href="about/about.html">About Me</a>
+    </nav>
+    <footer>
+
+        <!-- The Contact Form -->
+        <div id="contactMe">
+            <h3 id="formtitle">Contact Me</h3>
+            <form action="#" method="get">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" cols="20" required></textarea>
+
+                <input type="submit">
+            </form>
+        </div>
+        <p>&copy; O'Rullian</p>
+        <a href="https://www.behance.net/gallery/35862615/Flash-Forward?locale=en_US">Background Image: "Flash Forward" by Maria Semelevich</a>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,42 @@
+h1 {
+    font-size: 200px;
+    animation: color-change 2s infinite;
+}
+
+@keyframes color-change {
+  0% { color: red; }
+  50% { color: white; }
+  100% { color: red; }
+}
+
+#wrapper {
+    background-color: rgba(255, 0, 0, 0.208);
+}
+
+img {
+  width: 300px;
+  height: 300px;
+  position: relative;
+  animation-name: myAnimation;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes myAnimation {
+  0%   {left:0px; top:0px;}
+  25%  {left:1000px; top:0px;}
+  50%  {left:800px; top:1100px;}
+  75%  {left:0px; top:400px;}
+  100% {left:0px; top:0px;}
+}
+
+section {
+    color: white;
+    font-size: 60px;
+}
+
+ul {
+    color: maroon;
+    font-size: 100px;
+}
