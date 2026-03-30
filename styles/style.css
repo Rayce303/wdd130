@@ -135,7 +135,7 @@ section img {
     color: #A5DD89;
 }
 
-#iceMain p {
+#iceMain p, #clientMain p {
     padding: 0px 20px 0px 20px;
 }
 
